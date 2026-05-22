@@ -2,10 +2,10 @@
 
 @theme {
     --color-pri-col: #1e40ae;
-    --color-gold: #f49e0b
+    --color-gold: #f49e0b;
     --color-white-shade: #f6f6f6;
     --color-deep-blue: #131a2a;
-    --color-footer-blue: #111828
+    --color-footer-blue: #111828;
     --animate-turn: rotate 3s ease-in-out 2s infinite;
     --color-blue-100:blue;
     --breakpoint-3x1: 104rem;
